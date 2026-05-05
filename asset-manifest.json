@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/WebKFC_2574801030098_nguyenhuuloc/static/css/main.946ae63c.css",
+    "main.js": "/WebKFC_2574801030098_nguyenhuuloc/static/js/main.3c5f193f.js",
+    "index.html": "/WebKFC_2574801030098_nguyenhuuloc/index.html",
+    "main.946ae63c.css.map": "/WebKFC_2574801030098_nguyenhuuloc/static/css/main.946ae63c.css.map",
+    "main.3c5f193f.js.map": "/WebKFC_2574801030098_nguyenhuuloc/static/js/main.3c5f193f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.946ae63c.css",
+    "static/js/main.3c5f193f.js"
+  ]
+}
